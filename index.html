@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RISE INVICTUS</title>
+  <meta name="description" content="RISE INVICTUS — discipline, courage, and spiritual warfare for the modern warrior.">
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --black: #0a0a0a;
+      --gold: #c9a227;
+      --gold-bright: #e4c04f;
+      --red: #6e0f0f;
+      --text: #ece7da;
+      --text-dim: #a79f8e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      padding: 48px 20px 32px;
+      text-align: center;
+      border-bottom: 1px solid #222;
+      background:
+        radial-gradient(ellipse at top, rgba(110, 15, 15, 0.25), transparent 60%),
+        var(--black);
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      letter-spacing: 0.12em;
+      color: var(--gold-bright);
+      text-transform: uppercase;
+      text-shadow: 0 0 18px rgba(201, 162, 39, 0.35);
+    }
+
+    header p {
+      margin-top: 10px;
+      color: var(--text-dim);
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      padding: 16px 20px;
+      border-bottom: 1px solid #1c1c1c;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    nav a {
+      color: var(--text-dim);
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    section {
+      margin-bottom: 56px;
+    }
+
+    section h2 {
+      color: var(--gold);
+      font-size: 1.3rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      border-left: 3px solid var(--red);
+      padding-left: 12px;
+    }
+
+    .verse {
+      font-style: italic;
+      color: var(--text-dim);
+      border-left: 2px solid #333;
+      padding-left: 16px;
+      margin: 16px 0;
+    }
+
+    .card {
+      background: #121212;
+      border: 1px solid #242424;
+      border-radius: 4px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      color: var(--gold-bright);
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--text-dim);
+      font-size: 0.92rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 22px;
+      background: var(--gold);
+      color: var(--black);
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      border-radius: 2px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 20px;
+      color: #555;
+      font-size: 0.8rem;
+      border-top: 1px solid #1c1c1c;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Rise Invictus</h1>
+    <p>Unconquered in spirit. Forged in the fire.</p>
+  </header>
+
+  <nav aria-label="Primary navigation">
+    <a href="#mission">Mission</a>
+    <a href="#episode">Episode 001</a>
+    <a href="#product">The Warrior's Code</a>
+  </nav>
+
+  <main>
+    <section id="mission">
+      <h2>The Mission</h2>
+      <p>RISE INVICTUS exists for those fighting battles no one else can see — the warrior rebuilding discipline after failure, the believer holding faith through hardship, the soul choosing to rise when surrender would be easier.</p>
+      <p class="verse">"I can do all things through him who strengthens me." — Philippians 4:13</p>
+      <p>We tell stories of warriors, angels, and the war between light and darkness — not as entertainment alone, but as a mirror for the real battles of discipline, faith, and self-mastery every person fights daily.</p>
+    </section>
+
+    <section id="episode">
+      <h2>Episode 001 — The Awakening</h2>
+      <div class="card">
+        <h3>Watch the first chapter</h3>
+        <p>A lone warrior stands in a ruined world. Darkness surrounds him. Light breaks through. Winged figures emerge. The warrior rises.</p>
+        <a class="btn" href="#" id="ep1-link">Coming Soon</a>
+      </div>
+    </section>
+
+    <section id="product">
+      <h2>The Warrior's Code</h2>
+      <div class="card">
+        <h3>A 30-Day Discipline &amp; Resilience Guide</h3>
+        <p>Daily reflections, challenges, and accountability — built on verified Scripture and real warrior discipline. For those ready to forge themselves anew.</p>
+        <a class="btn" href="#" id="product-link">Coming Soon</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Rise Invictus. All original work.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
